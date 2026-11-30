@@ -1,0 +1,8 @@
+from itertools import product
+
+cnt = 0
+for val in product('моль', repeat=5):
+    val = ''.join(val)
+    if 'оь' not in val and val[0] != 'ь' and 'ьь' not in val:
+        cnt += 1
+print(cnt)
