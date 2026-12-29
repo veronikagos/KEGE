@@ -23,8 +23,6 @@ for num in nums:
 ans_1 = products.index(last_num) + 1
 
 reiting = start + end
-for pos, val in enumerate(reiting, start=1):
-    print(pos, val)
-# 522 ['97582', '97257']
-ans_2 = 966 - 522
+ans_2 = n - reiting.index(last_num) - 1
+
 print(ans_1, ans_2)
